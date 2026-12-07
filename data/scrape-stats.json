@@ -1,18 +1,9 @@
 {
-  "totalScrapes": 585,
-  "lastScrapeTime": "2026-12-06T15:08:41.797Z",
-  "successfulScrapes": 585,
+  "totalScrapes": 586,
+  "lastScrapeTime": "2026-12-07T18:19:30.850Z",
+  "successfulScrapes": 586,
   "failedScrapes": 0,
   "hackathonsCounts": [
-    {
-      "timestamp": "2026-08-28T18:08:40.483Z",
-      "count": 29,
-      "sources": {
-        "devfolio": 29,
-        "devpost": 0,
-        "placeholder": 0
-      }
-    },
     {
       "timestamp": "2026-08-29T12:12:13.197Z",
       "count": 29,
@@ -897,6 +888,15 @@
     },
     {
       "timestamp": "2026-12-06T15:08:41.797Z",
+      "count": 28,
+      "sources": {
+        "devfolio": 28,
+        "devpost": 0,
+        "placeholder": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T18:19:30.850Z",
       "count": 28,
       "sources": {
         "devfolio": 28,
