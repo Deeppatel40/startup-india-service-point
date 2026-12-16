@@ -1,6 +1,6 @@
 [
   {
-    "id": "devfolio-0-1797294097362",
+    "id": "devfolio-0-1797385890334",
     "title": "ETHChiangmai & Longevity Hackathon 2026",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -13,7 +13,7 @@
     "link": "https://chiangmai.devfolio.co/"
   },
   {
-    "id": "devfolio-1-1797294097368",
+    "id": "devfolio-1-1797385890335",
     "title": "Hacksprint 3.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -26,8 +26,8 @@
     "link": "https://hacksprint-3.devfolio.co/"
   },
   {
-    "id": "devfolio-2-1797294097368",
-    "title": "Hack Nexus 2027",
+    "id": "devfolio-2-1797385890341",
+    "title": "SKYVEX'27",
     "desc": "Hackathon",
     "date": "Check website for dates",
     "mode": "Online",
@@ -36,10 +36,10 @@
       "Technology"
     ],
     "organiser": "Devfolio",
-    "link": "https://hack-nexus.devfolio.co/"
+    "link": "https://skyvex.devfolio.co/"
   },
   {
-    "id": "devfolio-3-1797294097368",
+    "id": "devfolio-3-1797385890341",
     "title": "Innerve 11.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -52,7 +52,20 @@
     "link": "https://innerve-11.devfolio.co/"
   },
   {
-    "id": "devfolio-4-1797294097369",
+    "id": "devfolio-4-1797385890341",
+    "title": "Hack Nexus 2027",
+    "desc": "Hackathon",
+    "date": "Check website for dates",
+    "mode": "Online",
+    "location": "India",
+    "sectorTags": [
+      "Technology"
+    ],
+    "organiser": "Devfolio",
+    "link": "https://hack-nexus.devfolio.co/"
+  },
+  {
+    "id": "devfolio-5-1797385890342",
     "title": "Winter of Code 6.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -65,33 +78,7 @@
     "link": "https://woc6.devfolio.co/"
   },
   {
-    "id": "devfolio-5-1797294097369",
-    "title": "GOA BUILDATHON 27",
-    "desc": "Hackathon",
-    "date": "Check website for dates",
-    "mode": "Online",
-    "location": "India",
-    "sectorTags": [
-      "Technology"
-    ],
-    "organiser": "Devfolio",
-    "link": "https://goa-buildathon.devfolio.co/"
-  },
-  {
-    "id": "devfolio-6-1797294097369",
-    "title": "HACK WITH GDG S4",
-    "desc": "Hackathon",
-    "date": "Check website for dates",
-    "mode": "Online",
-    "location": "India",
-    "sectorTags": [
-      "Technology"
-    ],
-    "organiser": "Devfolio",
-    "link": "https://hack-with-gdg-s4.devfolio.co/"
-  },
-  {
-    "id": "devfolio-7-1797294097370",
+    "id": "devfolio-6-1797385890342",
     "title": "Techacks 5.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -104,7 +91,33 @@
     "link": "https://techacks05.devfolio.co/"
   },
   {
-    "id": "devfolio-8-1797294097370",
+    "id": "devfolio-7-1797385890342",
+    "title": "GOA BUILDATHON 27",
+    "desc": "Hackathon",
+    "date": "Check website for dates",
+    "mode": "Online",
+    "location": "India",
+    "sectorTags": [
+      "Technology"
+    ],
+    "organiser": "Devfolio",
+    "link": "https://goa-buildathon.devfolio.co/"
+  },
+  {
+    "id": "devfolio-8-1797385890342",
+    "title": "HACK WITH GDG S4",
+    "desc": "Hackathon",
+    "date": "Check website for dates",
+    "mode": "Online",
+    "location": "India",
+    "sectorTags": [
+      "Technology"
+    ],
+    "organiser": "Devfolio",
+    "link": "https://hack-with-gdg-s4.devfolio.co/"
+  },
+  {
+    "id": "devfolio-9-1797385890343",
     "title": "HACK 6.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -117,7 +130,7 @@
     "link": "https://hack-1736.devfolio.co/"
   },
   {
-    "id": "devfolio-9-1797294097371",
+    "id": "devfolio-10-1797385890343",
     "title": "Makeathon 9.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -130,20 +143,7 @@
     "link": "https://makeathon-9.devfolio.co/"
   },
   {
-    "id": "devfolio-10-1797294097372",
-    "title": "haxfinity",
-    "desc": "Hackathon",
-    "date": "Check website for dates",
-    "mode": "Online",
-    "location": "India",
-    "sectorTags": [
-      "Technology"
-    ],
-    "organiser": "Devfolio",
-    "link": "https://haxfinity.devfolio.co/"
-  },
-  {
-    "id": "devfolio-11-1797294097372",
+    "id": "devfolio-11-1797385890343",
     "title": "PeakHacks 2027",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -156,8 +156,8 @@
     "link": "https://peakhacks-2027.devfolio.co/"
   },
   {
-    "id": "devfolio-12-1797294097373",
-    "title": "doubleSlash 5.0",
+    "id": "devfolio-12-1797385890344",
+    "title": "haxfinity",
     "desc": "Hackathon",
     "date": "Check website for dates",
     "mode": "Online",
@@ -166,11 +166,11 @@
       "Technology"
     ],
     "organiser": "Devfolio",
-    "link": "https://doubleslash5.devfolio.co/"
+    "link": "https://haxfinity.devfolio.co/"
   },
   {
-    "id": "devfolio-13-1797294097373",
-    "title": "DevNexus Vidisha",
+    "id": "devfolio-13-1797385890344",
+    "title": "Electrothon 9.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
     "mode": "Online",
@@ -179,10 +179,10 @@
       "Technology"
     ],
     "organiser": "Devfolio",
-    "link": "https://devnexus-3.devfolio.co/"
+    "link": "https://electrothon-9.devfolio.co/"
   },
   {
-    "id": "devfolio-14-1797294097374",
+    "id": "devfolio-14-1797385890344",
     "title": "Minefesto 2K27",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -195,7 +195,20 @@
     "link": "https://minefesto2k27.devfolio.co/"
   },
   {
-    "id": "devfolio-15-1797294097374",
+    "id": "devfolio-15-1797385890344",
+    "title": "DevNexus Vidisha",
+    "desc": "Hackathon",
+    "date": "Check website for dates",
+    "mode": "Online",
+    "location": "India",
+    "sectorTags": [
+      "Technology"
+    ],
+    "organiser": "Devfolio",
+    "link": "https://devnexus-3.devfolio.co/"
+  },
+  {
+    "id": "devfolio-16-1797385890345",
     "title": "Convergence-1.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -208,7 +221,20 @@
     "link": "https://convergence2027.devfolio.co/"
   },
   {
-    "id": "devfolio-16-1797294097375",
+    "id": "devfolio-17-1797385890345",
+    "title": "doubleSlash 5.0",
+    "desc": "Hackathon",
+    "date": "Check website for dates",
+    "mode": "Online",
+    "location": "India",
+    "sectorTags": [
+      "Technology"
+    ],
+    "organiser": "Devfolio",
+    "link": "https://doubleslash5.devfolio.co/"
+  },
+  {
+    "id": "devfolio-18-1797385890345",
     "title": "HackTU 8.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -221,7 +247,7 @@
     "link": "https://hacktu-8.devfolio.co/"
   },
   {
-    "id": "devfolio-17-1797294097375",
+    "id": "devfolio-19-1797385890345",
     "title": "HACK2027",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -234,8 +260,8 @@
     "link": "https://hack2027.devfolio.co/"
   },
   {
-    "id": "devfolio-18-1797294097376",
-    "title": "Texus 2027",
+    "id": "devfolio-20-1797385890346",
+    "title": "Hacktonix '27",
     "desc": "Hackathon",
     "date": "Check website for dates",
     "mode": "Online",
@@ -244,23 +270,10 @@
       "Technology"
     ],
     "organiser": "Devfolio",
-    "link": "https://texus27.devfolio.co/"
+    "link": "https://hacktonix-27.devfolio.co/"
   },
   {
-    "id": "devfolio-19-1797294097376",
-    "title": "HackCelerate'27",
-    "desc": "Hackathon",
-    "date": "Check website for dates",
-    "mode": "Online",
-    "location": "India",
-    "sectorTags": [
-      "Technology"
-    ],
-    "organiser": "Devfolio",
-    "link": "https://hackcelerate27.devfolio.co/"
-  },
-  {
-    "id": "devfolio-20-1797294097376",
+    "id": "devfolio-21-1797385890346",
     "title": "ECLIPSE 7.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -273,7 +286,7 @@
     "link": "https://eclipse.devfolio.co/"
   },
   {
-    "id": "devfolio-21-1797294097376",
+    "id": "devfolio-22-1797385890346",
     "title": "CODERAVE 2.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -286,7 +299,7 @@
     "link": "https://coderave-2.devfolio.co/"
   },
   {
-    "id": "devfolio-22-1797294097376",
+    "id": "devfolio-23-1797385890346",
     "title": "Off The Way",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -299,20 +312,7 @@
     "link": "https://off-the-way.devfolio.co/"
   },
   {
-    "id": "devfolio-23-1797294097377",
-    "title": "Susegad Sprint 2027",
-    "desc": "Hackathon",
-    "date": "Check website for dates",
-    "mode": "Online",
-    "location": "India",
-    "sectorTags": [
-      "Technology"
-    ],
-    "organiser": "Devfolio",
-    "link": "https://susegad-sprint-1.devfolio.co/"
-  },
-  {
-    "id": "devfolio-24-1797294097377",
+    "id": "devfolio-24-1797385890346",
     "title": "hackodisha-6.0",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -325,7 +325,7 @@
     "link": "https://hackodisha-6a.devfolio.co/"
   },
   {
-    "id": "devfolio-25-1797294097377",
+    "id": "devfolio-25-1797385890346",
     "title": "promptwaves",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -338,7 +338,7 @@
     "link": "https://promptwaves.devfolio.co/"
   },
   {
-    "id": "devfolio-26-1797294097377",
+    "id": "devfolio-26-1797385890347",
     "title": "MakerSpark",
     "desc": "Hackathon",
     "date": "Check website for dates",
@@ -351,7 +351,7 @@
     "link": "https://makerspark.devfolio.co/"
   },
   {
-    "id": "devfolio-27-1797294097377",
+    "id": "devfolio-27-1797385890347",
     "title": "ABHYUDAYA 2026",
     "desc": "Hackathon",
     "date": "Check website for dates",
